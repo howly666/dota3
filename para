@@ -1,0 +1,36 @@
+@media(max-width:600px) {
+    .pict {
+        display: block;
+        width: 80%;
+        max-width: 300px;
+    }
+}
+--------------------------------------
+.pict {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+  flex-direction: row;
+}
+
+.big {
+  flex-basis: 120%;
+}
+
+@media (max-width: 1000px) {
+  .pict {
+    flex-wrap: wrap;
+  }
+
+  .big {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .pict {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+----------------------------------------
